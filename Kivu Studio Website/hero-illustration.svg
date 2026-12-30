@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 540" role="img" aria-labelledby="title desc">
+  <title id="title">A team bringing a digital idea to life</title>
+  <desc id="desc">Two people work together beside a laptop, with floating order and progress cards.</desc>
+  <defs>
+    <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fffdfb"/>
+      <stop offset="1" stop-color="#f1e6f1"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="322" cy="473" rx="246" ry="24" fill="#4c294e" opacity=".11"/>
+  <path d="M111 407c-28-80 11-208 120-258 102-48 248-24 307 73 65 108 2 232-117 266-125 36-267 10-310-81Z" fill="#f8dcd2"/>
+  <circle cx="520" cy="105" r="41" fill="#f3cb69"/>
+  <path d="M64 170h22m-11-11v22M571 325h22m-11-11v22" stroke="#b84f35" stroke-width="4" stroke-linecap="round"/>
+  <path d="M99 126c4-11 17-11 21 0 11-4 20 5 16 15 8 8 3 21-8 22-4 11-17 11-21 0-11 4-20-5-16-15-8-8-3-21 8-22Z" fill="#e6a19a"/>
+  <g stroke="#352b33" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M166 441h351" fill="none" stroke-width="5"/>
+    <path d="M228 289v145m168-145v145" fill="none" stroke="#99664d" stroke-width="11"/>
+    <path d="M210 432h38m132 0h39" fill="none" stroke-width="9"/>
+    <path d="M293 302 272 438h57l18-136m-2 0 22 136h54l-32-136" fill="#4c294e" stroke-width="4"/>
+    <path d="M278 299c7-41 41-57 79-48 38 8 52 41 52 68l-102 8Z" fill="#f4b241" stroke-width="4"/>
+    <path d="m310 266 33 44 24-46" fill="#f8e2d8" stroke-width="3"/>
+    <path d="M314 203c-3 29 10 48 31 50 23 2 40-19 39-47l-3-35-63 1Z" fill="#8f513b" stroke-width="4"/>
+    <path d="M315 195c-16-38 8-76 44-81 37-5 55 23 48 55-12-12-19-24-22-38-15 22-40 31-70 29Z" fill="#412739" stroke-width="4"/>
+    <path d="M309 171c-12-39 8-74 43-81 22-4 41 3 53 19-30-6-57 14-70 46Z" fill="#d64745" stroke-width="4"/>
+    <path d="M329 190h1m34 0h1" stroke="#241e22" stroke-width="6"/>
+    <path d="M337 215c10 8 22 8 32-1" fill="none" stroke="#fff4e7" stroke-width="4"/>
+    <path d="M457 295c16-27 37-40 65-40 28 0 46 14 54 41l13 88H451Z" fill="#6c8874" stroke-width="4"/>
+    <path d="M480 284c-5-19-1-43 16-53 19-11 43 1 45 24 2 18-7 35-21 41-15 7-35 1-40-12Z" fill="#a86647" stroke-width="4"/>
+    <path d="M477 248c-2-30 17-48 42-45 20 2 29 19 24 39-11-3-20-10-25-19-6 12-22 21-41 25Z" fill="#332934" stroke-width="4"/>
+    <path d="M454 390h132l-16 54H466Z" fill="#4c294e" stroke-width="4"/>
+    <path d="M469 443v25m105-25v25" fill="none" stroke-width="8"/>
+  </g>
+  <g transform="rotate(-5 390 300)">
+    <rect x="367" y="192" width="199" height="149" rx="12" fill="url(#screen)" stroke="#352b33" stroke-width="4"/>
+    <path d="M367 219h199" stroke="#352b33" stroke-width="3"/>
+    <circle cx="383" cy="205" r="3" fill="#b84f35"/>
+    <circle cx="395" cy="205" r="3" fill="#f3cb69"/>
+    <circle cx="407" cy="205" r="3" fill="#769879"/>
+    <path d="M389 241h71m-71 13h48" stroke="#b84f35" stroke-width="6" stroke-linecap="round"/>
+    <path d="M389 282h22v41h-22zm32-14h22v55h-22zm32 22h22v33h-22zm32-27h22v60h-22z" fill="#d66b50"/>
+    <path d="M389 329h119" stroke="#d7c7d5" stroke-width="3"/>
+  </g>
+  <g transform="rotate(7 466 144)">
+    <rect x="415" y="114" width="161" height="69" rx="13" fill="#fffdfb" stroke="#eadfd9" stroke-width="2"/>
+    <circle cx="440" cy="148" r="15" fill="#dce9df"/>
+    <path d="m433 148 5 5 10-12" fill="none" stroke="#557760" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="464" y="143" fill="#241e22" font-family="Arial,sans-serif" font-size="11" font-weight="700">A new order</text>
+    <text x="464" y="159" fill="#70696b" font-family="Arial,sans-serif" font-size="9">Your idea is moving</text>
+  </g>
+  <g transform="rotate(-7 170 327)">
+    <rect x="83" y="291" width="115" height="53" rx="11" fill="#4c294e"/>
+    <circle cx="102" cy="317" r="7" fill="#f3cb69"/>
+    <path d="M116 311h58m-58 12h41" stroke="#fffdfb" stroke-width="4" stroke-linecap="round"/>
+  </g>
+</svg>
